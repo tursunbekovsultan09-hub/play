@@ -1,0 +1,79 @@
+/* Жалпы барактын стили */
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #2c3e50;
+    margin: 0;
+    color: #ecf0f1;
+}
+
+.game-container {
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+#status {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #f1c40f;
+    letter-spacing: 1px;
+}
+
+/* Шахмат тактасынын торчосу (Grid) */
+.board {
+    display: grid;
+    grid-template-columns: repeat(8, 75px);
+    grid-template-rows: repeat(8, 75px);
+    border: 6px solid #1a252f;
+    border-radius: 4px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+}
+
+/* Клеткалардын стили */
+.cell {
+    width: 75px;
+    height: 75px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.2s ease;
+}
+
+/* Ак жана кара клеткалар */
+.white-cell {
+    background-color: #f0d9b5;
+}
+
+.black-cell {
+    background-color: #b58863;
+}
+
+/* Фигура тандалгандагы эффект */
+.cell.selected {
+    background-color: #baa33a !important;
+}
+
+/* Фигураны басканда бир аз чоңойтуу */
+.piece {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.1s ease;
+}
+
+.piece:active {
+    transform: scale(1.1);
+}
